@@ -5,7 +5,7 @@ API REST desenvolvida em **Delphi** com o framework **[Horse](https://github.com
 > Faz parte do meu portfólio. É a base de um ecossistema:
 > - o cliente desktop [delphi-vcl-client](https://github.com/kauelessa/delphi-vcl-client) (VCL + DevExpress) consome todos os endpoints desta API e cria os pedidos;
 > - o [delphi-emissor-nfe](https://github.com/kauelessa/delphi-emissor-nfe) (ACBr) fatura esses pedidos como NF-e, lendo-os de `GET /pedidos` e `GET /clientes/:id`, e avisa a API quando a nota é autorizada ou cancelada;
-> - o app de força de vendas [delphi-fmx-forca-vendas](https://github.com/kauelessa/delphi-fmx-forca-vendas) (FireMonkey, Windows e Android, em construção) tira pedidos na rua, até sem internet, e sincroniza com esta API.
+> - o app de força de vendas [delphi-fmx-forca-vendas](https://github.com/kauelessa/delphi-fmx-forca-vendas) (FireMonkey, Windows e Android) tira pedidos na rua, **até sem internet** (SQLite local), com GPS, câmera (código de barras e QR), biometria, mapa e assinatura do cliente, e sincroniza com esta API. O pedido segue para o delphi-vcl-client e para o delphi-emissor-nfe, e a NF-e volta para o app pela própria API.
 >
 > O ciclo completo: **pedido no app → gestão no cliente VCL → NF-e no emissor → o app mostra "Faturado na NF-e 123"**.
 
